@@ -1,54 +1,115 @@
 ﻿date,stock_id,title,source,link,score
-2026-11-27,2308,台股多空激戰3萬9！聯發科、台達電翻黑 台積電能扛住？ - UDN,UDN,https://udn.com/news/story/7251/9905052,-0.3
-2026-11-27,2308,2308 台達電 - 今天烙賽還不烙賽？ - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190065397,-0.5
-2026-11-27,2308,"【即時新聞】台達電盤中股價轉弱！以1,120元平盤開出，大盤面臨震盪考驗 - CMoney投資網誌",CMoney投資網誌,https://cmnews.com.tw/article/newsyoudeservetoknow-71c694d9-ea0d-11f1-bc41-c831bfa7ca63,-0.3
-2026-11-27,2308,【年底黑馬股1】 迎12月年底作帳！專家點名「20檔績效黑馬」 台達電、群聯扮反彈急先鋒 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E3%80%90%E5%B9%B4%E5%BA%95%E9%BB%91%E9%A6%AC%E8%82%A11%E3%80%91-%E8%BF%8E12%E6%9C%88%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%EF%BC%81%E5%B0%88%E5%AE%B6%E9%BB%9E%E5%90%8D%E3%80%8C20%E6%AA%94%E7%B8%BE%E6%95%88%E9%BB%91%E9%A6%AC%E3%80%8D-%E5%8F%B0%E9%81%94%E9%9B%BB%E3%80%81%E7%BE%A4%E8%81%AF%E6%89%AE%E5%8F%8D%E5%BD%88%E6%80%A5%E5%85%88%E9%8B%92-042555286.html,0.6
-2026-11-27,2308,【年底作帳潛力股1】 迎12月年底作帳！專家點名「20檔績效黑馬」 台達電、群聯扮反彈急先鋒 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E3%80%90%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%E6%BD%9B%E5%8A%9B%E8%82%A11%E3%80%91-%E8%BF%8E12%E6%9C%88%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%EF%BC%81%E5%B0%88%E5%AE%B6%E9%BB%9E%E5%90%8D%E3%80%8C20%E6%AA%94%E7%B8%BE%E6%95%88%E9%BB%91%E9%A6%AC%E3%80%8D-%E5%8F%B0%E9%81%94%E9%9B%BB%E3%80%81%E7%BE%A4%E8%81%AF%E6%89%AE%E5%8F%8D%E5%BD%88%E6%80%A5%E5%85%88%E9%8B%92-053043573.html,0.6
-2026-11-27,2308,【年底作帳潛力股1】 迎12月年底作帳！分析師點名「20檔績效黑馬」 台達電、群聯扮反彈急先鋒 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E3%80%90%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%E6%BD%9B%E5%8A%9B%E8%82%A11%E3%80%91-%E8%BF%8E12%E6%9C%88%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%EF%BC%81%E5%88%86%E6%9E%90%E5%B8%AB%E9%BB%9E%E5%90%8D%E3%80%8C20%E6%AA%94%E7%B8%BE%E6%95%88%E9%BB%91%E9%A6%AC%E3%80%8D-%E5%8F%B0%E9%81%94%E9%9B%BB%E3%80%81%E7%BE%A4%E8%81%AF%E6%89%AE%E5%8F%8D%E5%BD%88%E6%80%A5%E5%85%88%E9%8B%92-065936967.html,0.6
-2026-11-27,2308,台積電炸819億成交額逆勢收高價！欣興、台達電站穩紅盤 「這ASIC大廠」卻慘淪刀下魂 - Yahoo股市,Yahoo股市,https://news.google.com/rss/articles/CBMi3gNBVV95cUxPSUJ0eHVSLTR0VjhuMm4yR2VtSWNuaG4xakVJVVk1V0U2WkVoOTBIX0pNb1RWU2hEM2g1b3hNSXY1a19vSFkxMkFZSndRcVZ4TGZFd2ZoSEwwY2lEVUw0M1pPS0VXTXc1NE81eHhDdE5ETDEzWDdqR1I3Zlc5R1JCSzM4dTR3aE9HcXB1MXRHU25fWnFVYS1ZYUJFWFZUNmQyWGREOHhVWnFlMFJaSE42ejRDeTJtX21VWm5GWU5oTmdtdE9iYjhGX0o2ZU5FUWhaNkNKMTFaajdpRjlDVE9zbkVxNDVWUXVJM0dGU3Bya0ZmNVhwcWJnRDRxTlRVYkUzZnlubElWLXdkSi1RbWZocmJxV0RQV3dxUHcxcGQ2X2I1VmZTN0dRRTgteE1mcHFVNFl5TjNTVE16b0FUMENXVmlvX3ludEJyWUpXNjBMYmlMeVFDMDY0dHNUTzhFM2cwYkNFMGEtck9JeVVIMVMyeXlYbU1PS0F6SDA5RjItdWhXaktsT1pUb0ZNaktWRF96cWVXQ3FVUjVPUm1Jb1A3clpONGY1TXVsbm9qNWlDRTdoTkg4VDFic090eWNubjBhVU5UZVB5MEpnRFBRZ3hKVGRXc0JBZy03SDZ0d0JR?oc=5,0.2
-2026-11-27,2308,台積電炸819億成交額逆勢收高價！欣興、台達電站穩紅盤 「這ASIC大廠」卻慘淪刀下魂 - FTNN新聞,FTNN新聞,https://www.ftnn.com.tw/news/600141,0.2
-2026-11-27,2317,鴻海攜手北榮！「AI化療機器人」亮相 輝達、川崎重工全入列 - TVBS新聞,TVBS新聞,https://news.tvbs.com.tw/tech/4056770,0.6
-2026-11-27,2317,2317 鴻海 - 修正之後雙引擎- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190085863,0.2
-2026-11-27,2317,2317 鴻海 - 鴻海尾牙邀約A-Lin演出！傳45分鐘唱酬開價600萬 2年身價翻倍- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190107489,0.1
-2026-11-27,2317,2317 鴻海 - 鴻海增持雲智匯獲越南放行首批股權預計12月3日交割- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190151362,0.4
-2026-11-27,2317,2317 鴻海 - 阿北今日新影片無聊可以看看需要觀看率7位同學問題陸續上架了- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190162140,0.0
-2026-11-27,2317,2317 鴻海 - 27-Nov.-2026 當日個股 – 三大法人合計買超... - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190165567,0.3
-2026-11-27,2317,鴻海集團強化先進醫療加工 旗下富聯天鷹二廠啟用 - 自由時報,自由時報,https://stock.ltn.com.tw/article/rbyb7g5awujc,0.5
-2026-11-27,2317,2317 鴻海 - 柯文哲選前之夜新竹站台，預言高虹安「20年後成政壇要角」 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190178211,0.0
-2026-11-27,2330,2330 台積電 - 台積電投資美國微妙變化！亞利桑那水電吃緊，德州投資將成談判籌碼？ - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190059866,-0.3
-2026-11-27,2330,2330 台積電 - 蔡氏幽默😂 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190060437,0.0
-2026-11-27,2330,快訊／台積電漲5元至2150 台股漲80點來到39232點 - ETtoday財經雲,ETtoday財經雲,https://finance.ettoday.net/news/3279216,0.5
-2026-11-27,2330,快訊／台積電漲5元至2150　台股漲80點來到39232點 - ETtoday財經雲,ETtoday財經雲,https://finance.ettoday.net/news/3279216,0.5
-2026-11-27,2330,黑色星期五市場觀望？台積電小漲至2160元後翻黑震盪 分析師：仍是甜甜價 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%BA%94%E5%B8%82%E5%A0%B4%E8%A7%80%E6%9C%9B%EF%BC%9F%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%8F%E6%BC%B2%E8%87%B32160%E5%85%83%E5%BE%8C%E7%BF%BB%E9%BB%91%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E4%BB%8D%E6%98%AF%E7%94%9C%E7%94%9C%E5%83%B9-012733567.html,0.2
-2026-11-27,2330,2330 台積電 - 外資期貨空單還在加，台股就沒戲了？別急，中小型正在悄悄接棒- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190067914,-0.2
-2026-11-27,2330,2330 台積電 - 快訊／台積電漲5元至2150 台股漲80點來到39232點 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190070820,0.5
-2026-11-27,2330,2330 台積電 - 006208擬1拆7比0050更親民！搭配009826降低單一市場集中風險- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190071127,0.3
-2026-11-27,2382,廣達（2382）本益比10倍殖利率9%－熱門話題｜股市爆料同學會 - CMoney,CMoney,https://mobile.cmoney.tw/forum/stock/2382?s=stockfindetail&trending=3,0.5
-2026-11-27,2412,三大法人買賣超 – 外資買超(2603)長榮、(2882)國泰金，投信買超(8299)群聯、(2412)中華電，法人合計賣超213.04億元 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2603-%E9%95%B7%E6%A6%AE--2882-%E5%9C%8B%E6%B3%B0%E9%87%91-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-8299-%E7%BE%A4%E8%81%AF--2412-%E4%B8%AD%E8%8F%AF%E9%9B%BB-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85213-04%E5%84%84%E5%85%83--1127--6b09417bd52b190116fec4fe,0.2
-2026-11-27,2412,中華電(2412) 個股概覽 | 個股 - 股市 - CMoney,CMoney,https://www.cmoney.tw/finance/2412/f00025,0.0
-2026-11-27,2412,【1127台股盤後】美股感恩節休市，台股震盪收漲 156 點！外資連續 10 日賣超，投本比鎖定【中砂】、【金像電】、【中華電】 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/MarketTrends/-1127%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E7%BE%8E%E8%82%A1%E6%84%9F%E6%81%A9%E7%AF%80%E4%BC%91%E5%B8%82-%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E6%94%B6%E6%BC%B2-156-%E9%BB%9E-%E5%A4%96%E8%B3%87%E9%80%A3%E7%BA%8C-10-%E6%97%A5%E8%B3%A3%E8%B6%85-%E6%8A%95%E6%9C%AC%E6%AF%94%E9%8E%96%E5%AE%9A-%E4%B8%AD%E7%A0%82---%E9%87%91%E5%83%8F%E9%9B%BB---%E4%B8%AD%E8%8F%AF%E9%9B%BB--6b09452e21692a00c7c00e3a,0.2
-2026-11-27,2412,2412 中華電- 美商Coupang 酷澎響應政府資安人才培育首度贊助資安技能金盾獎- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190144604,0.2
-2026-11-27,2412,中華電（2412）巴逆逆點名還沒崩－熱門話題｜股市爆料同學會 - CMoney,CMoney,https://mobile.cmoney.tw/forum/stock/2412?s=main-force&trending=1,0.0
-2026-11-27,2454,台股多空激戰3萬9！聯發科、台達電翻黑 台積電能扛住？ - UDN,UDN,https://udn.com/news/story/7251/9905052,-0.3
-2026-11-27,2454,聯發科（2454）做什麼？股價先漲停又重摔跌停？Q3財報優於預期，AI ASIC成長動能完整解析｜豐雲學堂2026 年 11 月 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/StockWiki/%E8%81%AF%E7%99%BC%E7%A7%91-2454-%E5%81%9A%E4%BB%80%E9%BA%BC-%E8%82%A1%E5%83%B9%E5%85%88%E6%BC%B2%E5%81%9C%E5%8F%88%E9%87%8D%E6%91%94%E8%B7%8C%E5%81%9C-Q3%E8%B2%A1%E5%A0%B1%E5%84%AA%E6%96%BC%E9%A0%90%E6%9C%9F-AI-ASIC%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD%E5%AE%8C%E6%95%B4%E8%A7%A3%E6%9E%90-6af3bb58c13651258ff0cdda,0.4
-2026-11-27,2454,2454 聯發科 - 低接- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190064521,0.2
-2026-11-27,2454,聯發科跌深還嫌貴？專家估EPS從70元飆上300元卻揭1大弱點：護城河不如台積電- 上市櫃 - 旺得富理財網,旺得富理財網,https://wantrich.chinatimes.com/news/20261127900235-420101,-0.4
-2026-11-27,2454,Google TPU v10 傳導入 512GB HBM5！聯發科或成潛在合作夥伴 - 鏈新聞 ABMedia,鏈新聞 ABMedia,https://abmedia.io/google-tpu-v10-hbm5-mediatek,0.5
-2026-11-27,2454,2454 聯發科 - Google HBM5 聯發科有希望接下base die設計 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190148203,0.4
-2026-11-27,2454,聯發科 兩檔放閃 - 經濟日報,經濟日報,https://money.udn.com/money/story/5739/9906443?from=edn_subcatelist_cate,0.3
-2026-11-27,2454,聯發科 兩檔放閃 - UDN,UDN,https://udn.com/news/story/7255/9906443,0.3
-2026-11-27,2881,富邦金、國泰金 四檔靚 - 經濟日報,經濟日報,https://money.udn.com/money/story/5739/9906444?from=edn_search_result,0.4
-2026-11-27,2881,富邦金、國泰金 四檔靚 - UDN,UDN,https://udn.com/news/story/7255/9906444,0.4
-2026-11-27,2882,【即時新聞】國泰金(2882)最新獲外資狂掃2萬張，土洋激戰還能追嗎？ - CMoney投資網誌,CMoney投資網誌,https://cmnews.com.tw/article/newsyoudeservetoknow-b65846b3-ea0e-11f1-928e-519486417112,0.5
-2026-11-27,2882,【即時新聞】國泰金(2882)最新獲外資狂掃2萬張，土洋激戰還能追嗎？ - CMoney,CMoney,https://www.cmoney.tw/notes/note-detail.aspx?nid=1300445,0.5
-2026-11-27,2882,10月金控獲利已寫今年新低 11月恐更慘？國泰金領軍三金控今開法說 - UDN,UDN,https://udn.com/news/story/7251/9905446,-0.5
-2026-11-27,2882,【即時新聞】國泰金10月獲利逆勢月增逾35％，法說會登場關注後續市場波動影響 - CMoney,CMoney,https://www.cmoney.tw/notes/note-detail.aspx?nid=1300540,0.6
-2026-11-27,2882,【即時新聞】國泰金10月獲利逆勢月增逾35%，法說會登場關注後續市場波動影響 - CMoney投資網誌,CMoney投資網誌,https://cmnews.com.tw/article/newsyoudeservetoknow-e3e120a4-ea26-11f1-9177-79beca667594,0.6
-2026-11-27,2882,【即時新聞】國泰金10月獲利逆勢月增逾35%，法說會登場關注後續市場波動影響 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190109673,0.6
-2026-11-27,2882,國泰金法說／獲利、淨值雙創同期新高 明年股利「有望創高」 - TVBS新聞,TVBS新聞,https://news.tvbs.com.tw/money/4057024,0.8
-2026-11-27,2882,國泰金法說／獲利、淨值雙創同期新高 明年股利「有望創高」 - TVBS,TVBS,https://tech.tvbs.com.tw/money/4057024,0.8
-2026-11-27,3711,3711 日月光投控- 輝達占比降近8 百分點，ASIC 搶食台積電CoWoS！ - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190077826,-0.3
-2026-11-27,3711,3711 日月光投控- 下場不一定賺，看穩再出手- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190131517,0.0
+2026-12-01,2308,經濟證券頭條：台達電東莞大擴產 - 富聯網,富聯網,https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2451522002&PU=0010,0.5
+2026-12-01,2308,台股開低迅速翻紅！台積電、台達電跌10元開出 聯發科飆漲75元、16檔個股火速漲停 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%96%8B%E4%BD%8E%E8%BF%85%E9%80%9F%E7%BF%BB%E7%B4%85-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E9%81%94%E9%9B%BB%E8%B7%8C10%E5%85%83%E9%96%8B%E5%87%BA-%E8%81%AF%E7%99%BC%E7%A7%91%E9%A3%86%E6%BC%B275%E5%85%83-16%E6%AA%94%E5%80%8B%E8%82%A1%E7%81%AB%E9%80%9F%E6%BC%B2%E5%81%9C-010900016.html,0.4
+2026-12-01,2330,台積電跌5元至2275　台股翻紅漲百點 - ETtoday財經雲,ETtoday財經雲,https://finance.ettoday.net/news/3281262,-0.2
+2026-12-01,2330,台股開盤下跌不到1點 台積電跌10元 - Yahoo新聞,Yahoo新聞,https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E4%B8%8B%E8%B7%8C%E4%B8%8D%E5%88%B01%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C10%E5%85%83-010956104.html,-0.4
+2026-12-01,2330,台股盤中／飆近千點、飛越42K！台積電翻紅漲40元 南亞科、欣興漲停 - TVBS新聞,TVBS新聞,https://news.tvbs.com.tw/money/4058829,0.9
+2026-12-01,2454,鉅亨速報 - Factset 最新調查：聯發科(2454-TW)EPS預估上修至73.43元，預估目標價為6000元 - TradingView,TradingView,https://tw.tradingview.com/news/cnyes:93fea4c74acdf:0/,0.9
+2026-12-01,2891,鉅亨速報 - Factset 最新調查：中信金(2891-TW)EPS預估上修至4.24元，預估目標價為75.5元 - TradingView,TradingView,https://www.tradingview.com/news/cnyes:fd30a148facdf:0/,0.9
+2026-12-01,2891,2891 中信金 - 中信金明年股息有機會超越今年 配發率上看65% 法人估逾 5... - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190326715,0.8
+2026-12-01,2891,2891 中信金- 中信銀前三季海外獲利佔比34%，明年增設美日據點- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190332208,0.6
+2026-12-01,2891,中信金（2891）法說｜中信銀10月利差回到1.66%，第四季看哪3個數字？ - 口袋證券,口袋證券,https://www.pocket.tw/school/articles/article-mx46h867/,0.4
+2026-11-30,2308,2308 台達電- 台達電領軍帶領Ai基建電力往前衝😀😀😀 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190199943,0.8
+2026-11-30,2308,台達電、光寶科搶攻800V電源大餅！AI用電量將飆破9500億度 2027年迎出貨新動能 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E5%8F%B0%E9%81%94%E9%9B%BB-%E5%85%89%E5%AF%B6%E7%A7%91%E6%90%B6%E6%94%BB800v%E9%9B%BB%E6%BA%90%E5%A4%A7%E9%A4%85-ai%E7%94%A8%E9%9B%BB%E9%87%8F%E5%B0%87%E9%A3%86%E7%A0%B49500%E5%84%84%E5%BA%A6-2027%E5%B9%B4%E8%BF%8E%E5%87%BA%E8%B2%A8%E6%96%B0%E5%8B%95%E8%83%BD-021000038.html,0.7
+2026-11-30,2308,亞馬遜re:Invent 2026本周登場 台達電、jpp、良維動起來 [經濟日報] - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=75951900&PU=1011,0.4
+2026-11-30,2308,南亞250元還是甜甜價？台達電何時能漲回2585元？這檔「上方都冤魂」！台塑化、台玻...阮慕驊公開2027年10檔黑馬股 - 今周刊,今周刊,https://www.businesstoday.com.tw/article/category/183008/post/202611270033/,-0.3
+2026-11-30,2308,杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」 - 今周刊,今周刊,https://www.businesstoday.com.tw/article/category/183008/post/202611300005/,-0.2
+2026-11-30,2308,2308 台達電- 看來大家都在等財報- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190248512,0.0
+2026-11-30,2308,台達電（2308）做什麼？能否重回兩千元股價？從電源龍頭到AI 資料中心布局一次看｜股市話題｜豐雲學堂2026 年 11 月 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/StockWiki/%E5%8F%B0%E9%81%94%E9%9B%BB-2308-%E5%81%9A%E4%BB%80%E9%BA%BC-%E8%83%BD%E5%90%A6%E9%87%8D%E5%9B%9E%E5%85%A9%E5%8D%83%E5%85%83%E8%82%A1%E5%83%B9-%E5%BE%9E%E9%9B%BB%E6%BA%90%E9%BE%8D%E9%A0%AD%E5%88%B0-AI-%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E5%B8%83%E5%B1%80%E4%B8%80%E6%AC%A1%E7%9C%8B-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-68ccf71c6a908684a69d2598,0.3
+2026-11-30,2308,《證交所》今日單一證券鉅額成交股票：台達電、台積電、萬海 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6376023001&PU=1002,0.0
+2026-11-30,2317,2317 鴻海 - 鴻海砸14.5 億併購Sony 車載相機模組，低調功臣「新煒」浮上檯面闢新局- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190214872,0.7
+2026-11-30,2317,2317 鴻海 - 放心499對海公公沒用要買的來 - 股市爆料同學會 - CMoney,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHVnQ0NktJczFJTGRudjZ3cUI3UVViNW15YjdJZjRzOVVHUmpETkZ0X3RoakdGOGJ0SVVOSWlaOGN0NUF1T2ZEamdjRFpxV3BvYVJldzc3S20?oc=5,0.3
+2026-11-30,2317,鴻海（2317）太空AI與貨櫃算力－熱門話題｜股市爆料同學會 - CMoney,CMoney,https://mobile.cmoney.tw/forum/stock/2317?s=pb&trending=3,0.5
+2026-11-30,2317,"2317 鴻海 - 投信-614 緯創-82 廣達-1,408 - 股市爆料同學會 - CMoney",CMoney,https://www.cmoney.tw/forum/article/190252346,-0.5
+2026-11-30,2317,2317 鴻海 - 今天MSCI調整，我也跟著調整了。 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190311137,0.0
+2026-11-30,2317,個股：鴻海(2317)12/3-12/11參與投資人說明會 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2451469002&PU=0009,0.1
+2026-11-30,2330,大選前「神祕買盤」狂砸台積電！專家曝選後觀察重點 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E5%A4%A7%E9%81%B8%E5%89%8D-%E7%A5%9E%E7%A5%95%E8%B2%B7%E7%9B%A4-%E7%8B%82%E7%A0%B8%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%B0%88%E5%AE%B6%E6%9B%9D%E9%81%B8%E5%BE%8C%E8%A7%80%E5%AF%9F%E9%87%8D%E9%BB%9E-000000855.html,0.2
+2026-11-30,2330,台積電選舉後開門紅！盤中漲50元至2230元重返月線 分析師看多 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%81%B8%E8%88%89%E5%BE%8C%E9%96%8B%E9%96%80%E7%B4%85%EF%BC%81%E7%9B%A4%E4%B8%AD%E6%BC%B250%E5%85%83%E8%87%B32230%E5%85%83%E9%87%8D%E8%BF%94%E6%9C%88%E7%B7%9A-%E5%88%86%E6%9E%90%E5%B8%AB%E7%9C%8B%E5%A4%9A-013958855.html,0.8
+2026-11-30,2330,"討論牆 | 盤中速報 - 台積電(2330)股價拉至漲停，漲停價2425.0元，成交35,847張 - LINE TODAY",LINE TODAY,https://today.line.me/tw/v3/posts/list/article/eLRvvyg,1.0
+2026-11-30,2330,台積電Q3分紅開獎！碩畢工程師年薪估400萬、主任上看800萬 股民喊：新竹房價又要漲了 - UDN,UDN,https://udn.com/news/story/12806/9910330,0.5
+2026-11-30,2330,晶圓代工是什麼？從 2 奈米到成熟製程漲價題材，聯電、力積電、台積電等概念股一次看｜豐雲學堂2026 年 11 月 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/industry/%E6%99%B6%E5%9C%93%E4%BB%A3%E5%B7%A5%E6%98%AF%E4%BB%80%E9%BA%BC-%E5%BE%9E-2-%E5%A5%88%E7%B1%B3%E5%88%B0%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B%E6%BC%B2%E5%83%B9%E9%A1%8C%E6%9D%90-%E8%81%AF%E9%9B%BB-%E5%8A%9B%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%AD%89%E6%A6%82%E5%BF%B5%E8%82%A1%E4%B8%80%E6%AC%A1%E7%9C%8B-6b0009f84d0b4c3a1338b180,0.3
+2026-11-30,2330,台股飆1679上第6大！台積電領近1500家齊揚 - 自由財經,自由財經,https://ec.ltn.com.tw/article/breakingnews/5657938,0.9
+2026-11-30,2330,"10天砸近1,600億！國家隊狂掃台積電7.5萬張 買賣超前15大一次看 - Yahoo新聞",Yahoo新聞,https://tw.news.yahoo.com/10%E5%A4%A9%E7%A0%B8%E8%BF%911-600%E5%84%84-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E7%8B%82%E6%8E%83%E5%8F%B0%E7%A9%8D%E9%9B%BB7-5%E8%90%AC%E5%BC%B5-%E8%B2%B7%E8%B3%A3%E8%B6%85%E5%89%8D15%E5%A4%A7-033419895.html,0.7
+2026-11-30,2330,2330 台積電 - 干擾因素暫消除，步步為營。 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190229190,0.4
+2026-11-30,2412,中華電（2412）投信買進外資倒貨－熱門話題｜股市爆料同學會 - CMoney,CMoney,https://mobile.cmoney.tw/forum/stock/2412?s=eps&trending=2,-0.2
+2026-11-30,2412,三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(8299)群聯、(2412)中華電，法人合計買超528.82億元 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--2454-%E8%81%AF%E7%99%BC%E7%A7%91-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-8299-%E7%BE%A4%E8%81%AF--2412-%E4%B8%AD%E8%8F%AF%E9%9B%BB-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85528-82%E5%84%84%E5%85%83--1130--6b0d37f06019e00020f68265,0.8
+2026-11-30,2412,中華電信驚傳遭AI駭客攻擊！4.6萬筆抽獎個資疑外洩 官方急祭補救措施 - 知新聞,知新聞,https://www.knews.com.tw/news/2E7285992862F98E582CA79D3E5E366B,-0.8
+2026-11-30,2412,駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明 - TVBS新聞,TVBS新聞,https://news.tvbs.com.tw/money/4058683,-0.8
+2026-11-30,2412,電信龍頭受AI駭客攻擊 中華電：部分資料疑似遭未授權存取但未外洩 - UDN,UDN,https://udn.com/news/story/7240/9911356,-0.3
+2026-11-30,2412,電信龍頭受 AI 駭客攻擊 中華電：部分資料疑似遭未授權存取 但未外洩 - 經濟日報,經濟日報,https://money.udn.com/money/story/5612/9911356,-0.3
+2026-11-30,2412,電信龍頭受 AI 駭客攻擊 中華電：部分資料疑似遭未授權存取 但未外洩 - 聚財網,聚財網,https://news.wearn.com/c2157314.html,-0.3
+2026-11-30,2412,"中華電信將開放5G SA 網路 1,399以上資費客戶免費換卡享升級 - 聚財網",聚財網,https://news.wearn.com/c2157401.html,0.4
+2026-11-30,2454,2454 聯發科 - 漲停來吧 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190225916,0.9
+2026-11-30,2454,台股上漲原因曝光！漲1600點攻41K，15檔千金股回神漲停、信驊也返萬金，台積電聯發科欣興…29檔續航力必看 - 今周刊,今周刊,https://www.businesstoday.com.tw/article/category/183008/post/202611300009/,0.9
+2026-11-30,2454,台股狂飆1811點「史上第4大漲點」，外資終止連10賣，台積電聯發科欣興…29檔續航力必看 - 今周刊,今周刊,https://www.businesstoday.com.tw/article/category/183008/post/202611300009/,0.9
+2026-11-30,2454,"聯發科（2454）做什麼？股價能否站穩4,000元？Q3財報優於預期，AI ASIC成長動能完整解析｜豐雲學堂2026 年 11 月 - 永豐金證券",永豐金證券,https://www.sinotrade.com.tw/richclub/StockWiki/%E8%81%AF%E7%99%BC%E7%A7%91-2454-%E5%81%9A%E4%BB%80%E9%BA%BC-%E8%82%A1%E5%83%B9%E8%83%BD%E5%90%A6%E7%AB%99%E7%A9%A94-000%E5%85%83-Q3%E8%B2%A1%E5%A0%B1%E5%84%AA%E6%96%BC%E9%A0%90%E6%9C%9F-AI-ASIC%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD%E5%AE%8C%E6%95%B4%E8%A7%A3%E6%9E%90-6af3bb58c13651258ff0cdda,0.7
+2026-11-30,2454,"聯發科（2454）做什麼？股價盤中站回4,000元？Q3財報優於預期，AI ASIC成長動能完整解析｜豐雲學堂2026 年 11 月 - 永豐金證券",永豐金證券,https://www.sinotrade.com.tw/richclub/StockWiki/%E8%81%AF%E7%99%BC%E7%A7%91-2454-%E5%81%9A%E4%BB%80%E9%BA%BC-%E8%82%A1%E5%83%B9%E7%9B%A4%E4%B8%AD%E7%AB%99%E5%9B%9E4-000%E5%85%83-Q3%E8%B2%A1%E5%A0%B1%E5%84%AA%E6%96%BC%E9%A0%90%E6%9C%9F-AI-ASIC%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD%E5%AE%8C%E6%95%B4%E8%A7%A3%E6%9E%90-6af3bb58c13651258ff0cdda,0.7
+2026-11-30,2454,三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(8299)群聯、(2412)中華電，法人合計買超528.82億元 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--2454-%E8%81%AF%E7%99%BC%E7%A7%91-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-8299-%E7%BE%A4%E8%81%AF--2412-%E4%B8%AD%E8%8F%AF%E9%9B%BB-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85528-82%E5%84%84%E5%85%83--1130--6b0d37f06019e00020f68265,0.8
+2026-11-30,2454,彭博：聯發科擬貸款450億元用於支持客製化AI晶片業務| 科技產業| 產經 - UDN,UDN,http://udn.com/news/story/7240/9911417?from=udn-catelistnews_ch2,0.3
+2026-11-30,2454,彭博：聯發科擬貸款450億元 用於支持客製化 AI 晶片業務 - 經濟日報,經濟日報,https://money.udn.com/money/story/5612/9911417,0.3
+2026-11-30,2881,富邦金（2881）漲停後急跌又反彈－熱門話題｜股市爆料同學會 - CMoney,CMoney,https://mobile.cmoney.tw/forum/stock/2881?s=reinvestment&trending=1,0.2
+2026-11-30,2881,富邦金控攜手視障跑者挑戰Garmin Run - 中央社 CNA,中央社 CNA,https://www.cna.com.tw/business/chinese/451556,0.0
+2026-11-30,2882,鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元 - TradingView,TradingView,https://tw.tradingview.com/news/cnyes:f859d8193acdf:0/,-0.8
+2026-11-30,2882,評價一表看》國泰金、兆豐金、第一金、富邦金、中信金、玉山金…6大金控誰配息最香？2家投顧都推它：殖利率最高5％ - 旺得富理財網,旺得富理財網,https://wantrich.chinatimes.com/news/20261130900114-420101,0.6
+2026-11-30,2882,國泰金殖利率亮眼，股淨比具提升空間- 新聞 - MoneyDJ,MoneyDJ,https://www.moneydj.com/z/DJA/News/DJANewsDetail_D5010D21-B7BB-4B97-A513-F5C4DFFE9B6F.djhtm,0.7
+2026-11-30,2882,國泰金股利配發上看5~6元？財務長定調：會反應獲利創高、端出具競爭力的殖利率 - Yahoo新聞,Yahoo新聞,https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E9%87%91%E8%82%A1%E5%88%A9%E9%85%8D%E7%99%BC%E4%B8%8A%E7%9C%8B5-6%E5%85%83-%E8%B2%A1%E5%8B%99%E9%95%B7%E5%AE%9A%E8%AA%BF-%E6%9C%83%E5%8F%8D%E6%87%89%E7%8D%B2%E5%88%A9%E5%89%B5%E9%AB%98-%E7%AB%AF%E5%87%BA%E5%85%B7%E7%AB%B6%E7%88%AD%E5%8A%9B%E7%9A%84%E6%AE%96%E5%88%A9%E7%8E%87-060002167.html,0.8
+2026-11-30,2882,國泰金股利配發上看5~6元？財務長定調：會反應獲利創高、端出具競爭力的殖利率 | 今周刊 - LINE TODAY,LINE TODAY,https://today.line.me/tw/v3/article/YarqvY8,0.8
+2026-11-30,2882,命運大不同！外資上周最愛國泰金賣超前三名全是金控股- 上市櫃 - 旺得富理財網,旺得富理財網,https://wantrich.chinatimes.com/news/20261130900250-420101,-0.5
+2026-11-30,2882,《台北股市》投信30日賣超前十大 7金控重傷失血 國泰金共倒貨10萬張 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6375892001&PU=1002,-0.9
+2026-11-30,2882,《台北股市》外資30日買超前十大 長榮集團兩檔居前 國泰金續補 - 富聯網,富聯網,https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6375889001&PU=0010,0.7
+2026-11-30,2891,"中信金法說會／前三季獲利再創同期新高 EPS 3.18元 淨值近7,300億元 - UDN",UDN,https://udn.com/news/story/7252/9910977,0.8
+2026-11-30,2891,中信金法說》57萬股東關心股利 總座高麗雪：配發率上看65% 法人估破4.5元 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E6%B3%95%E8%AA%AA%E3%80%8B57%E8%90%AC%E8%82%A1%E6%9D%B1%E9%97%9C%E5%BF%83%E8%82%A1%E5%88%A9-%E7%B8%BD%E5%BA%A7%E9%AB%98%E9%BA%97%E9%9B%AA%EF%BC%9A%E9%85%8D%E7%99%BC%E7%8E%87%E4%B8%8A%E7%9C%8B65-%E6%B3%95%E4%BA%BA%E4%BC%B0%E7%A0%B445%E5%85%83-074918426.html,0.7
+2026-11-30,2891,中信金法說》57萬股東關心股利 總座高麗雪：配發率上看65% 法人估破5元 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E6%B3%95%E8%AA%AA%E3%80%8B57%E8%90%AC%E8%82%A1%E6%9D%B1%E9%97%9C%E5%BF%83%E8%82%A1%E5%88%A9-%E7%B8%BD%E5%BA%A7%E9%AB%98%E9%BA%97%E9%9B%AA%EF%BC%9A%E9%85%8D%E7%99%BC%E7%8E%87%E4%B8%8A%E7%9C%8B65-%E6%B3%95%E4%BA%BA%E4%BC%B0%E7%A0%B45%E5%85%83-074228332.html,0.7
+2026-11-30,2891,中信金今年前三季獲利再創同期新高 股利有望超越前1年 - 壹蘋新聞網,壹蘋新聞網,https://news.nextapple.com/finance/20261130/84235949D7C419AE0081F015124F98D0,0.8
+2026-11-30,2891,中信金法說會／估明年台灣GDP成長5至6% 產業 K 型分化、升息趨勢未變 - UDN,UDN,https://udn.com/news/story/7252/9911077,0.4
+2026-11-30,2891,中信金：明年股利可望再創高；銀行流動性充裕 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91-%E6%98%8E%E5%B9%B4%E8%82%A1%E5%88%A9%E5%8F%AF%E6%9C%9B%E5%86%8D%E5%89%B5%E9%AB%98-%E9%8A%80%E8%A1%8C%E6%B5%81%E5%8B%95%E6%80%A7%E5%85%85%E8%A3%95-081600329.html,0.7
+2026-11-30,2891,中信金法說》AI有泡沫？高麗雪：資料中心曝險僅122億元 「訂單看到2027」 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E6%B3%95%E8%AA%AA%E3%80%8Bai%E6%9C%89%E6%B3%A1%E6%B2%AB%EF%BC%9F%E9%AB%98%E9%BA%97%E9%9B%AA%EF%BC%9A%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E6%9B%9D%E9%9A%AA%E5%83%85122%E5%84%84%E5%85%83-%E3%80%8C%E8%A8%82%E5%96%AE%E7%9C%8B%E5%88%B02027%E3%80%8D-082206182.html,0.5
+2026-11-30,2891,中信金法說》高麗雪看升息 台灣央行12月暫停穩信心 美先升後降 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E6%B3%95%E8%AA%AA%E3%80%8B%E9%AB%98%E9%BA%97%E9%9B%AA%E7%9C%8B%E5%8D%87%E6%81%AF-%E5%8F%B0%E7%81%A3%E5%A4%AE%E8%A1%8C12%E6%9C%88%E6%9A%AB%E5%81%9C%E7%A9%A9%E4%BF%A1%E5%BF%83-%E7%BE%8E%E5%85%88%E5%8D%87%E5%BE%8C%E9%99%8D-082522578.html,0.3
+2026-11-30,3711,3711 日月光投控 - 🍍定贏🍍切記‘’切記“”這一波下跌跟他完全沒關係 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190197114,0.6
+2026-11-30,3711,3711 日月光投控- 川普預告輝達新晶片…台股飆1811點半導體族群最嗨- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190324615,0.9
+2026-11-30,3711,日月光投控：日月光半導體製造8/5~11/27取得供營業用機器設備一批，計約10.22億元 - 台視全球資訊網,台視全球資訊網,https://www.ttv.com.tw/finance/view/?i=11202630085907313E260E73480F8808868CB26A366FAE1E&from=587,0.2
+2026-11-30,3711,"盤中速報 - 日月光投控(3711)股價拉至漲停，漲停價565.0元，成交15,716張 - TradingView",TradingView,https://tw.tradingview.com/news/cnyes:ee8adeab1acdf:0/,1.0
+2026-11-30,3711,快訊／台股狂飆1811點收復4萬1！台積電收2280元、聯發科、日月光投控漲逾8% - FTNN新聞,FTNN新聞,https://www.ftnn.com.tw/news/601095,1.0
+2026-11-30,3711,《半導體》日月光投控12月1日參加Bank of America舉辦線上法說 - 富聯網,富聯網,https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6375733001&PU=0010,0.1
+2026-11-30,3711,日月光投控：矽品精密工業9/30~11/30取得營業用機器設備6批，計約13.69億元 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190261709,0.2
+2026-11-30,3711,3711 日月光投控- 11/30主動式ETF籌碼日報- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190296688,0.0
+2026-11-29,2308,2308 台達電- 11/19大摩證券發布台達電研究報告- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190188517,0.0
+2026-11-29,2308,2308 台達電 - 差一個字差好多 台積電一直衝 台達電一直縮 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190236507,-0.5
+2026-11-29,2308,2308 台達電- 台達電領軍帶領Ai基建電力往前衝😀😀😀 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190199943,0.8
+2026-11-29,2308,台達電、南亞跌深反彈誰先噴！阮慕驊比4指標挑南亞不選台達電！ - JUKSY 街星,JUKSY 街星,https://www.juksy.com/article/156126,-0.3
+2026-11-29,2308,台達電、南亞跌深反彈誰會先噴？阮慕驊挑南亞，楚狂人：「上面都是冤魂！」 - JUKSY 街星,JUKSY 街星,https://www.juksy.com/article/156126,-0.4
+2026-11-29,2308,亞馬遜re:Invent 2026本周登場 台達電、jpp、良維動起來 - UDN,UDN,https://udn.com/news/story/7240/9909649,0.4
+2026-11-29,2308,AI基建夯台達電、光寶科搶商機- 日報 - 工商時報,工商時報,https://www.ctee.com.tw/news/20261130700203-439901,0.6
+2026-11-29,2308,AI基建夯 台達電、光寶科搶商機 - 中時新聞網,中時新聞網,https://www.chinatimes.com/newspapers/20261130000341-260206,0.6
+2026-11-29,2317,鴻海(2317) 今日股價與討論 - 股市爆料同學會 - CMoney,CMoney,https://mobile.cmoney.tw/forum/stock/2317?utm_source=cmnews&utm_medium=article_stocklink&_gl=1%2Ajr0uv9%2A_gcl_au%2ANTM3NTA2OTQ1LjE3OTI1NzkzMzguNTY2NTMyNTcuMTc5NTYwNDI2OS4xNzk1Njg0Mjc2LjExNDA0NTkwMTUuMTc5NTYxMjY3Ni4xNzk1Njg0Mjc2,0.0
+2026-11-29,2317,2317 鴻海 - GTC DC 來了！輝達壓軸盛會定錨AI 市況傳推貨櫃式運算系統鴻海進補- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190193934,0.8
+2026-11-29,2330,2330 台積電 - 數據分析！外資今年賣超3.49兆台積佔70%🤑 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190187854,-0.6
+2026-11-29,2330,2330 台積電 - 本益比如果超過20倍以上不要買- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190189043,-0.3
+2026-11-29,2330,外資賣台股3.5兆是逃離？專家：減碼台積電- 財經新聞 - PChome Online 新聞,PChome Online 新聞,https://news.pchome.com.tw/finance/nownews/20261129/index-79592082600622207003.html,-0.5
+2026-11-29,2330,外資賣台股3.5兆是逃離？專家：減碼台積電 - Yahoo新聞,Yahoo新聞,https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B3%A3%E5%8F%B0%E8%82%A13-5%E5%85%86%E6%98%AF%E9%80%83%E9%9B%A2-%E5%B0%88%E5%AE%B6-%E6%B8%9B%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB-025346117.html,-0.5
+2026-11-29,2330,2330 台積電 - 本週台股看法！11/30～12/4 - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190190034,0.0
+2026-11-29,2330,台積電展示AI設計套件 A14布局布線可由AI輔助 - 優分析 UAnalyze,優分析 UAnalyze,https://uanalyze.com.tw/articles/8153761891,0.4
+2026-11-29,2330,台積電展示AI設計套件A14布局布線可由AI輔助 - 鉅亨網,鉅亨網,https://news.cnyes.com/news/id/6674827,0.4
+2026-11-29,2330,2330 台積電 - 《莎拉的型態學教室》❤️加密貨幣、美債、國際盤與台指（上集） - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190190903,0.0
+2026-11-29,2382,廣達（2382）本益比10倍殖利率9%－熱門話題｜股市爆料同學會 - CMoney,CMoney,https://mobile.cmoney.tw/forum/stock/2382?s=margin-trading&trending=2,0.5
+2026-11-29,2412,【1127台股盤後】美股感恩節休市，台股震盪收漲 156 點！外資連續 10 日賣超，投本比鎖定【中砂】、【金像電】、【中華電】 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/MarketTrends/-1127%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E7%BE%8E%E8%82%A1%E6%84%9F%E6%81%A9%E7%AF%80%E4%BC%91%E5%B8%82-%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E6%94%B6%E6%BC%B2-156-%E9%BB%9E-%E5%A4%96%E8%B3%87%E9%80%A3%E7%BA%8C-10-%E6%97%A5%E8%B3%A3%E8%B6%85-%E6%8A%95%E6%9C%AC%E6%AF%94%E9%8E%96%E5%AE%9A-%E4%B8%AD%E7%A0%82---%E9%87%91%E5%83%8F%E9%9B%BB---%E4%B8%AD%E8%8F%AF%E9%9B%BB--6b09452e21692a00c7c00e3a,0.2
+2026-11-29,2454,「黃」者歸來好戲只演1天！專家示警輝達烏雲未散 再揭聯發科、臻鼎反彈緊盯「這條線」 - 工商時報,工商時報,https://www.ctee.com.tw/news/20261129700242-430201,-0.6
+2026-11-29,2454,2454 聯發科 - 今天我的操作立場是：先守、不急買；有風險的持股，反彈才考慮調... - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190232814,-0.2
+2026-11-29,2454,2454 聯發科 - 發哥距離最上面均線-7% (比大盤還強了) - 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190243868,0.3
+2026-11-29,2454,"討論牆 | 盤中速報 - 聯發科(2454)股價拉至漲停，漲停價3670.0元，成交5,843張 - LINE TODAY",LINE TODAY,https://today.line.me/tw/v3/posts/list/article/OpBoZZB,1.0
+2026-11-29,2454,聯發科 ASIC放量 - 工商時報,工商時報,https://www.ctee.com.tw/news/20261130700245-439901,0.6
+2026-11-29,2881,2881 富邦金- 今天躺著等…鈔票入袋- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190194752,0.6
+2026-11-29,2882,明年配息有望衝5元？國泰金前三季賺破千億、EPS 6.94元 財務長：明年配發率挑戰35%～53% - FTNN新聞,FTNN新聞,https://www.ftnn.com.tw/news/600773,0.8
+2026-11-29,2882,10月金控獲利已寫今年新低 11月恐更慘？國泰金領軍三金控今開法說 - 經濟日報,經濟日報,https://money.udn.com/money/story/5607/9905446,-0.7
+2026-11-29,2882,將永續融入核心職能 國泰金獲台灣企業永續獎14項肯定 - 經濟日報,經濟日報,https://money.udn.com/money/story/5613/9901906,0.4
+2026-11-29,2882,鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元 - TradingView,TradingView,https://fr.tradingview.com/news/cnyes:f859d8193acdf:0/,-0.8
+2026-11-29,2882,2882 國泰金- 〈台股盤前要聞〉國壽提前減碼股票淨值比仍穩守11.2%以上、台新銀與新光銀拚元旦整併- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190194098,0.2
+2026-11-29,2882,《台北股市》投信27日賣超股：國泰金、台新新光金、長榮 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6374963001&PU=1002,-0.6
+2026-11-29,2882,《外資》買超股：鴻海、長榮、國泰金 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6374985001&PU=0031,0.7
+2026-11-29,2891,〈中信金法說〉高麗雪看台灣明年經濟審慎樂觀、AI長線趨勢不變升息在所難免｜新聞快訊｜豐雲學堂 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/news/6b0d573271992d5745ef9ed2,0.5
+2026-11-29,3711,"討論牆 | 盤中速報 - 日月光投控(3711)急拉3.1%報597.0元，成交11,439張 - LINE TODAY",LINE TODAY,https://today.line.me/tw/v3/posts/list/article/peZezJN,0.8
+2026-11-29,3711,討論牆| 鉅亨速報- Factset 最新調查：日月光投控(3711-TW)EPS預估上修至17.89元，預估目標價為660元 - LINE TODAY,LINE TODAY,https://today.line.me/tw/v3/posts/list/article/PG59O6l,0.9
+2026-11-29,3711,3711 日月光投控- 上上籤- 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/190309152,0.5
 2026-11-24,2308,快訊／台股開盤暴漲3363點！反攻4萬點大關 台積電、聯發科、台達電逾500檔個股全部漲停 - Yahoo股市,Yahoo股市,https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E6%9A%B4%E6%BC%B23363%E9%BB%9E-%E5%8F%8D%E6%94%BB4%E8%90%AC%E9%BB%9E%E5%A4%A7%E9%97%9C-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E8%81%AF%E7%99%BC%E7%A7%91-010700080.html,1.0
 2026-11-24,2308,台達電（2308）做什麼？股價連飆 2 漲停、重返千元俱樂部？從電源龍頭到AI資料中心布局一次看｜股市話題 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/StockWiki/%E5%8F%B0%E9%81%94%E9%9B%BB-2308-%E5%81%9A%E4%BB%80%E9%BA%BC-%E9%80%A3%E9%A3%862-%E5%BE%9E%E9%9B%BB%E6%BA%90%E9%BE%8D%E9%A0%AD%E5%88%B0AI%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-%E7%87%9F%E6%94%B6%E7%BA%8C%E5%89%B5%E9%AB%98-%E6%AF%9B%E5%88%A9%E7%8E%87%E5%8D%BB%E4%B8%8B%E6%BB%91-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-68ccf71c6a908684a69d2598,1.0
 2026-11-24,2308,台達電（2308）做什麼？反彈連 2 漲停、重返千元股價，從電源龍頭到AI資料中心布局一次看｜股市話題 - 永豐金證券,永豐金證券,https://www.sinotrade.com.tw/richclub/StockWiki/%E5%8F%B0%E9%81%94%E9%9B%BB-2308-%E5%81%9A%E4%BB%80%E9%BA%BC-%E5%8F%8D%E5%BD%88%E9%80%A3-2-%E6%BC%B2%E5%81%9C-%E9%87%8D%E8%BF%94%E5%8D%83%E5%85%83%E8%82%A1%E5%83%B9-%E5%BE%9E%E9%9B%BB%E6%BA%90%E9%BE%8D%E9%A0%AD%E5%88%B0AI%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E5%B8%83%E5%B1%80%E4%B8%80%E6%AC%A1%E7%9C%8B-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-68ccf71c6a908684a69d2598,1.0
@@ -15463,130 +15524,3 @@
 2025-12-02,3711,個股：日月光投控(3711)12/3受邀參加UBS舉辦之法人說明會 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2292661002&PU=0009,0.0
 2025-12-02,3711,3711 日月光投控- 今日台股大盤在多方氣勢帶動下，表現亮眼！加權指數終場大漲2...｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175266085,0.5
 2025-12-02,3711,3711 日月光投控- 今日台股大盤在多方氣勢帶動下，表現亮眼！加權指數終場大漲2...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175266085,0.5
-2025-12-01,2308,【12/01 產業即時新聞】電源供應器族群盤中領漲，權值股台達電穩步走高，AI伺服器需求持續點火！ - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/cmoneyairesearcher-e6ba35be-ce59-11f0-8723-c4f27d649b0c,0.8
-2025-12-01,2308,台達電產能緊，子公司砸逾33億泰國建新廠 - 台視全球資訊網,台視全球資訊網,https://www.ttv.com.tw/finance/view/1220250109143539C8D7D0674906BD07347BE989984EF018/587,0.4
-2025-12-01,2308,【11:04 即時新聞】臺達電(2308)盤中強彈近4%，AI擴產題材點火，短線籌碼壓力仍在 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/cmoneyairesearcher-790cca4d-ce62-11f0-afa7-42eb57d49c57,0.4
-2025-12-01,2308,台達電搶當最強權值股！股價急漲近5%直逼980元大關 - Yahoo,Yahoo,https://tw.stock.yahoo.com/news/%E5%8F%B0%E9%81%94%E9%9B%BB%E6%90%B6%E7%95%B6%E6%9C%80%E5%BC%B7%E6%AC%8A%E5%80%BC%E8%82%A1%EF%BC%81%E8%82%A1%E5%83%B9%E6%80%A5%E6%BC%B2%E8%BF%915%E7%9B%B4%E9%80%BC980%E5%85%83%E5%A4%A7%E9%97%9C-034816167.html,0.9
-2025-12-01,2308,【即時新聞】台達電受惠資料中心電源升級最新動向，今日股價逆勢走揚成電源族群焦點 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-5562b359-ce75-11f0-bda4-c0de7b76ee2b,0.7
-2025-12-01,2308,【即時新聞】台達電今日逆勢走高，成為BBU族群抗跌焦點個股之一 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-bfe66296-ce7d-11f0-8330-47f082ec5d97,0.6
-2025-12-01,2308,《台北股市》台達電、鴻海、台積電列「特選臺灣TOP50指數」前3成分股 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6014353001&PU=1002,0.5
-2025-12-01,2308,【即時新聞】台達電列入最新特選臺灣TOP50指數前十大成分股，聚焦大型權值股動能表現 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-ce00ac04-ce96-11f0-af75-3151600f2798,0.5
-2025-12-01,2317,鴻海奪 Google 伺服器大單 供貨 TPU 運算托盤搶占 ASIC 商機 - LINE TODAY,LINE TODAY,https://today.line.me/tw/v3/article/zNQv705,0.9
-2025-12-01,2317,2317 鴻海 - 鴻海奪 Google 伺服器大單 供貨 TPU 運算托盤搶占...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175228972,0.9
-2025-12-01,2317,焦點股》鴻海：不甩外資大賣 震盪小跌 - 自由財經,自由財經,https://ec.ltn.com.tw/article/breakingnews/5263600,-0.2
-2025-12-01,2317,【即時新聞】鴻海今日與台積電同步回檔，壓抑大盤指數回測27500關卡 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-df1bf733-ce7d-11f0-bbb1-a231182d3f06,-0.5
-2025-12-01,2317,2317 鴻海 - 外資想利用鴻海接到Google大單利多出貨，但這次散戶學乖了｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175240791,0.2
-2025-12-01,2317,郭台銘長女旗下2家公司 出清鴻海持股套現逾11億元 - 自由財經,自由財經,https://ec.ltn.com.tw/article/breakingnews/5264263,-0.7
-2025-12-01,2317,鴻海大股東申報轉讓5180張! 郭台銘長女郭曉玲名下2公司出清持股 套現逾11億元 - 奇摩新聞,奇摩新聞,https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%A4%A7%E8%82%A1%E6%9D%B1%E7%94%B3%E5%A0%B1%E8%BD%89%E8%AE%935180%E5%BC%B5-%E9%83%AD%E5%8F%B0%E9%8A%98%E9%95%B7%E5%A5%B3%E9%83%AD%E6%9B%89%E7%8E%B2%E5%90%8D%E4%B8%8B2%E5%85%AC%E5%8F%B8%E5%87%BA%E6%B8%85%E6%8C%81%E8%82%A1-%E5%A5%97%E7%8F%BE%E9%80%BE11%E5%84%84%E5%85%83-112854201.html,-0.7
-2025-12-01,2317,郭台銘長女出手！申讓鴻海5180張 套現11億 - 奇摩新聞,奇摩新聞,https://tw.news.yahoo.com/%E9%83%AD%E5%8F%B0%E9%8A%98%E9%95%B7%E5%A5%B3%E5%87%BA%E6%89%8B-%E7%94%B3%E8%AE%93%E9%B4%BB%E6%B5%B75180%E5%BC%B5-%E5%A5%97%E7%8F%BE11%E5%84%84-115705985.html,-0.7
-2025-12-01,2330,台積電紅翻黑跌5元至1435　台股小跌55點 - ETtoday財經雲,ETtoday財經雲,https://finance.ettoday.net/news/3076292,-0.6
-2025-12-01,2330,台股早盤跌近百點 台積電跌5元 - 奇摩新聞,奇摩新聞,https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E8%B7%8C%E8%BF%91%E7%99%BE%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C5%E5%85%83-012248360.html,-0.6
-2025-12-01,2330,台積電一度跌15元至1425元！ 專家：AI泡沫疑慮未散 回檔反是買點 - Yahoo,Yahoo,https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%80%E5%BA%A6%E8%B7%8C15%E5%85%83%E8%87%B31425%E5%85%83%EF%BC%81-%E5%B0%88%E5%AE%B6%EF%BC%9Aai%E6%B3%A1%E6%B2%AB%E7%96%91%E6%85%AE%E6%9C%AA%E6%95%A3-%E5%9B%9E%E6%AA%94%E5%8F%8D%E6%98%AF%E8%B2%B7%E9%BB%9E-014157317.html,-0.2
-2025-12-01,2330,【即時新聞】台積電最新盤中遭獲利了結壓回，股價仍收紅0.35%，短線高檔換手中 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-1c06d6ff-ce5c-11f0-81fa-bd9b069a2639,0.2
-2025-12-01,2330,【即時新聞】台積電最新股東數再創新高，短短半個月新增逾8.8萬人、受益ETF買氣同步升溫 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-c19006de-ce6c-11f0-a769-02d69f1f6850,0.4
-2025-12-01,2330,台股跌283點收最低27342　台積電跌30元至1410 - ETtoday財經雲,ETtoday財經雲,https://finance.ettoday.net/news/3076525,-0.9
-2025-12-01,2330,台股挫283點收最低27342點 台積電跌30元 - 奇摩新聞,奇摩新聞,https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%8C%AB283%E9%BB%9E%E6%94%B6%E6%9C%80%E4%BD%8E27342%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C30%E5%85%83-012248234.html,-0.9
-2025-12-01,2330,〈台股盤後〉台積電尾盤又遭狙殺收跌30元 指數跌284點痛失月線 - news.cnyes.com,news.cnyes.com,https://news.cnyes.com/news/id/6257930,-0.9
-2025-12-01,2412,幸福企業！中華電宣布明年加薪3900元 還有這些福利大放送 - 奇摩新聞,奇摩新聞,https://tw.news.yahoo.com/%E5%B9%B8%E7%A6%8F%E4%BC%81%E6%A5%AD-%E4%B8%AD%E8%8F%AF%E9%9B%BB%E5%AE%A3%E5%B8%83%E6%98%8E%E5%B9%B4%E5%8A%A0%E8%96%AA3900%E5%85%83-%E9%82%84%E6%9C%89%E9%80%99%E4%BA%9B%E7%A6%8F%E5%88%A9%E5%A4%A7%E6%94%BE%E9%80%81-074900692.html,0.3
-2025-12-01,2412,《ESG》科技守護石虎！中華電結合5G、AI推智慧保育- 上市櫃 - 旺得富理財網,旺得富理財網,https://wantrich.chinatimes.com/news/20251201900489-420101,0.3
-2025-12-01,2412,電信龍頭擴大東南亞布局！ 中華電信前進馬來西亞設公司 - 經濟日報,經濟日報,https://money.udn.com/money/story/5612/9175070,0.4
-2025-12-01,2412,中華電信深化東南亞布局 馬來西亞公司正式成立 - news.cnyes.com,news.cnyes.com,https://news.cnyes.com/news/id/6258438,0.4
-2025-12-01,2412,2412 中華電- 中華電信深化東南亞布局馬來西亞公司正式成立｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175242716,0.4
-2025-12-01,2412,2412 中華電- 中華電信深化東南亞布局馬來西亞公司正式成立｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175242716,0.4
-2025-12-01,2412,《通網股》中華電吉隆坡新據點啟用強化台商在馬國資通訊後盾- 上市櫃 - 旺得富理財網,旺得富理財網,https://wantrich.chinatimes.com/news/20251202900035-420101,0.4
-2025-12-01,2454,三大法人買賣超 – 外資買超(2454)聯發科、(7769)鴻勁，投信買超(2330)台積電、(3653)健策，法人合計賣超29.53億元 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/hotstock/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2454-%E8%81%AF%E7%99%BC%E7%A7%91--7769-%E9%B4%BB%E5%8B%81-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--3653-%E5%81%A5%E7%AD%96-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%8529-53%E5%84%84%E5%85%83--1128--6929626e2129d342641a0a87,0.4
-2025-12-01,2454,聯發科本週還可以買嗎? 台積電、台達電、鴻海、緯創呢? - news.cnyes.com,news.cnyes.com,https://news.cnyes.com/news/id/6257141,0.0
-2025-12-01,2454,聯發科「智在家鄉」升級進化 董座蔡明介：加速台灣創意能量 - 自由財經,自由財經,https://ec.ltn.com.tw/article/breakingnews/5263536,0.3
-2025-12-01,2454,聯發科智在家鄉 野球革命團隊抱走影響力共創獎百萬獎金 - 經濟日報,經濟日報,https://money.udn.com/money/story/5612/9173643?from=edn_newestlist_rank,0.3
-2025-12-01,2454,焦點股》聯發科：Google TPU訂單 絕處逢生 - 自由財經,自由財經,https://ec.ltn.com.tw/article/breakingnews/5263564,0.8
-2025-12-01,2454,【11:21 即時新聞】聯發科(2454)強勢攻高，期交所個股周選擇權題材點火，法人連買助攻多頭氣勢 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/cmoneyairesearcher-cc692c30-ce64-11f0-b895-213ec3ade614,0.8
-2025-12-01,2454,【11:21 即時新聞】聯發科(2454)強勢攻高，期交所個股周選擇權題材點火，法人連買助攻多頭氣勢 - CMoney,CMoney,https://www.cmoney.tw/notes/note-detail.aspx?nid=1045322,0.8
-2025-12-01,2454,【即時新聞】聯發科(2454)股價連番衝高，外資調升目標價至1800看好AI爆發期 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-0fac32e7-ce65-11f0-aae8-be5dbbcbc601,0.9
-2025-12-01,2881,2881 富邦金 - 🔥 外資大動作，資金流向引發關注 🔥 上周（11/24...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175246856,0.0
-2025-12-01,2881,富邦金首席羅瑋：Fed 逐步降息至3% 難回到疫情前的超低區間 - 聯合新聞網,聯合新聞網,https://udn.com/news/story/7239/9173974,0.0
-2025-12-01,2881,美明年期中選舉 富邦金首席羅瑋示警「第1季市場恐劇烈波動」留意6大指標 - Yahoo,Yahoo,https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%98%8E%E5%B9%B4%E6%9C%9F%E4%B8%AD%E9%81%B8%E8%88%89-%E5%AF%8C%E9%82%A6%E9%87%91%E9%A6%96%E5%B8%AD%E7%BE%85%E7%91%8B%E7%A4%BA%E8%AD%A6%E3%80%8C%E7%AC%AC1%E5%AD%A3%E5%B8%82%E5%A0%B4%E6%81%90%E5%8A%87%E7%83%88%E6%B3%A2%E5%8B%95%E3%80%8D%E7%95%99%E6%84%8F6%E5%A4%A7%E6%8C%87%E6%A8%99-035258309.html,-0.3
-2025-12-01,2881,《金融》富邦金羅瑋：2026全球經濟溫和成長Fed降息、股優於債- 上市櫃 - 旺得富理財網,旺得富理財網,https://wantrich.chinatimes.com/news/20251201900282-420101,0.5
-2025-12-01,2881,2881 富邦金- 外資賣超富邦金10萬張｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175248122,-0.7
-2025-12-01,2881,【公告】富邦金參加JPMorgan Greater China Financial Tour - Yahoo,Yahoo,https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%AF%8C%E9%82%A6%E9%87%91%E5%8F%83%E5%8A%A0jpmorgan-greater-china-financial-081424079.html,0.0
-2025-12-01,2881,便宜的日圓要掰了？富邦金羅瑋曝關鍵「轉折時間點」 - 聯合新聞網,聯合新聞網,https://udn.com/news/story/7239/9175103,0.0
-2025-12-01,2881,便宜的日圓要掰了？ 富邦金羅瑋曝關鍵「轉折時間點」 - 聯合新聞網,聯合新聞網,https://udn.com/news/story/7239/9175103,0.0
-2025-12-01,2882,【12/01券商評等報告彙整】國泰金(2882) 今日僅1家券商發布績效評等報告，評價為中立，目標價為63元。 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/cmoneyaicurator-42266e85-ce5c-11f0-b104-9d5e95b3d555,0.0
-2025-12-01,2882,【12/01券商評等報告彙整】國泰金(2882) 今日有7家券商發布績效評等報告，多數券商偏向中立，目標價區間為63～75元。 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/cmoneyaicurator-42266e85-ce5c-11f0-b104-9d5e95b3d555,0.0
-2025-12-01,2882,【12/01券商評等報告彙整】國泰金(2882) 今日僅1家券商發布績效評等報告，評價為中立，目標價為63元。 - CMoney,CMoney,https://www.cmoney.tw/notes/note-detail.aspx?nid=1045283,0.0
-2025-12-01,2882,【12/01券商評等報告彙整】國泰金(2882) 今日有7家券商發布績效評等報告，多數券商偏向中立，目標價區間為63～75元。 - CMoney,CMoney,https://www.cmoney.tw/notes/note-detail.aspx?nid=1045283,0.0
-2025-12-01,2882,【12/01券商評等報告彙整】國泰金(2882) 今日有7家券商發布績效評等報告，多數券商偏向中立，目標價區間為63～75元。 - 理財寶,理財寶,https://www.cmoney.tw/notes/note-detail.aspx?nid=1045283,0.0
-2025-12-01,2882,國泰金法說》李長庚喊台股明年3萬點不是夢，理由曝光！會有AI泡沫？「有擔心懷疑就不會過度狂熱」 | 今周刊 - LINE TODAY,LINE TODAY,https://today.line.me/tw/v3/article/vX3Pz38,0.7
-2025-12-01,2882,個股：國泰金(2882)12/2受邀參加摩根大通證券舉辦之投資人會議 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=2292436002&PU=1002,0.2
-2025-12-01,3711,三大法人買賣超– 外資買超(2327)國巨*、(3711)日月光投控，投信買超(2330)台積電、(8358)金居，法人合計賣超649.46億元(1105)｜豐雲學堂2025 年 11 月 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/hotstock/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2327-%E5%9C%8B%E5%B7%A8---3711-%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--8358-%E9%87%91%E5%B1%85-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85649-46%E5%84%84%E5%85%83--1105--690b0db1c34df711570aecba,1.0
-2025-12-01,3711,3711 日月光投控- 主動式ETF資金流入｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175238582,0.5
-2025-12-01,3711,《半導體》日月光投控12月3日受邀參加線上會議｜新聞快訊｜豐雲學堂 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/news/692e876c8ff59b56a6351347,0.0
-2025-11-30,2308,【即時新聞】台達電受惠資料中心電源升級最新動向，今日股價逆勢走揚成電源族群焦點 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175236247,0.7
-2025-11-30,2308,【11:04 即時新聞】臺達電(2308)盤中強彈近4%，AI擴產題材點火，短線籌碼壓力仍在 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175231744,0.4
-2025-11-30,2308,台達電與子公司晶睿 晚間8點30分同步召開重訊｜新聞快訊｜豐雲學堂 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/news/692d83428ff59b56a61d45f7,0.2
-2025-11-30,2308,「台股三哥」台達電與旗下晶睿 晚間8點半召開重訊記者會｜新聞快訊｜豐雲學堂 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/news/692d8a508ff59b56a62602ed,0.2
-2025-11-30,2308,2308 台達電 - 🔥 大摩大讚台達電！目標價直指 1288 元 🔥 摩根...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175244067,1.0
-2025-11-30,2308,台達電斥37億元將晶睿納為全資子公司 每股收購價100元溢價17%｜新聞快訊｜豐雲學堂 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/news/692d9f638ff59b56a64888e4,0.6
-2025-11-30,2317,2317 鴻海 - 【新手youtuber】還需要時間累積功力｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175221690,0.0
-2025-11-30,2317,2317 鴻海 - 【鴻海牌汽車上市?】｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175221832,0.0
-2025-11-30,2317,ASIC 伺服器崛起 鴻海好威通吃雲端服務供應商大單 - 經濟日報,經濟日報,https://money.udn.com/money/story/5612/9173182,0.8
-2025-11-30,2317,鴻海奪 Google 伺服器大單 供貨 TPU 運算托盤搶占 ASIC 商機 - 經濟日報,經濟日報,https://money.udn.com/money/story/5612/9173206,0.8
-2025-11-30,2317,鴻海奪Google伺服器大單 供貨TPU運算托盤…搶占ASIC商機 - 聯合新聞網,聯合新聞網,https://udn.com/news/story/7240/9173206,0.8
-2025-11-30,2317,鴻海奪 Google 伺服器大單 供貨 TPU 運算托盤搶占 ASIC 商機 | 經濟日報 - LINE TODAY,LINE TODAY,https://today.line.me/tw/v3/article/zNQv705,0.8
-2025-11-30,2317,2317 鴻海 - 量縮震盪、外資續賣：鴻海還在換手，方向未定｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175244708,-0.2
-2025-11-30,2317,2317 鴻海 - 鴻海收盤222 戰報：資券與技術指標總解讀！（啤酒頭開講）｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175245798,0.0
-2025-11-30,2330,"【即時新聞】台積電最新展望樂觀，市場估今年每股獲利75元、股價上看1,500元帶動台股多頭氣氛回升 - CMoney",CMoney,https://www.cmoney.tw/forum/article/175225297,0.9
-2025-11-30,2330,台積電導入藍氨創國內半導體業首例　單季可減碳約250公噸 - ETtoday財經雲,ETtoday財經雲,https://finance.ettoday.net/news/3076086,0.3
-2025-11-30,2330,2330 台積電 - 【產業隊長張捷盤勢分析與產業趨勢2025.11.30】｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175220680,0.0
-2025-11-30,2330,2330 台積電 - 【2025/11/24～11/28 點靈週更技術面分析】｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175222820,0.0
-2025-11-30,2330,"【即時新聞】台積電最新展望樂觀，市場估今年每股獲利75元、股價上看1,500元帶動台股多頭氣氛回升 - cmnews.com.tw",cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-d7c53f12-ce42-11f0-95e3-529640aabb09,0.9
-2025-11-30,2330,"2330 台積電 - 【即時新聞】台積電今日夜盤逆勢小漲5元，在1,425元附近抗衡全球利空波動｜CMoney 股市爆料同學會 - CMoney",CMoney,https://www.cmoney.tw/forum/article/175245625,0.4
-2025-11-30,2412,2412 中華電- 陳孝萱心臟病發緊急送醫連晨翔目睹媽被「抬上救護車」失控淚崩｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175220981,-0.2
-2025-11-30,2412,"中華電加薪發3億大紅包 2.2萬名員工明年定額加2,400元 - 經濟日報",經濟日報,https://money.udn.com/money/amp/story/5612/9173181,0.2
-2025-11-30,2412,"中華電信加薪發3億大紅包 2.2萬名員工明年定額加2,400元 - 聯合新聞網",聯合新聞網,https://udn.com/news/story/7240/9173181,0.2
-2025-11-30,2454,2454 聯發科 - 聯發科智在家鄉邁入第八年蔡明介：投入更多資源加速創新｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175236771,0.3
-2025-11-30,2454,"聯發科連五漲收1,395元 黃仁勳：Google TPU 點火「非輝達」AI 想像 - 經濟日報",經濟日報,https://money.udn.com/money/story/5710/9169123,0.8
-2025-11-30,2454,聯發科、信驊 四檔搶鏡 - 經濟日報,經濟日報,https://money.udn.com/money/story/5739/9167732,0.5
-2025-11-30,2454,外資認錯上調評等、目標價 聯發科續漲穩 TPU 軍心 這幾檔也逆勢上漲 - 經濟日報,經濟日報,https://money.udn.com/money/story/5710/9173995,0.8
-2025-11-30,2454,千金股夯爆！外資喊買3檔原因曝光「最落後代表股」聯發科絕地反攻- 日報 - 工商時報,工商時報,https://www.ctee.com.tw/news/20251201700227-439901,0.8
-2025-11-30,2454,2454 聯發科 - 美系外資出具最新報告指出，Google TPU業務在經過內部...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175243565,0.5
-2025-11-30,2454,【千金股夯爆！外資喊買3檔原因曝光】 摩根士丹利、麥格理證券分別升評聯發科（2454）與台光電（2383）至「優於大盤」，加上大和資本、摩根士丹利證券近期相繼力挺貿聯-KY（3665），千金族群人氣股行情重新啟動… - facebook.com,facebook.com,https://www.facebook.com/ctee.fans/posts/%E5%8D%83%E9%87%91%E8%82%A1%E5%A4%AF%E7%88%86%E5%A4%96%E8%B3%87%E5%96%8A%E8%B2%B73%E6%AA%94%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E9%BA%A5%E6%A0%BC%E7%90%86%E8%AD%89%E5%88%B8%E5%88%86%E5%88%A5%E5%8D%87%E8%A9%95%E8%81%AF%E7%99%BC%E7%A7%912454%E8%88%87%E5%8F%B0%E5%85%89%E9%9B%BB2383%E8%87%B3%E5%84%AA%E6%96%BC%E5%A4%A7%E7%9B%A4%E5%8A%A0%E4%B8%8A%E5%A4%A7%E5%92%8C%E8%B3%87%E6%9C%AC%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9%E8%AD%89%E5%88%B8%E8%BF%91%E6%9C%9F%E7%9B%B8%E7%B9%BC%E5%8A%9B%E6%8C%BA%E8%B2%BF%E8%81%AF-ky3665%E5%8D%83%E9%87%91%E6%97%8F/1269186671903408/,0.8
-2025-11-30,2881,"2881 富邦金- 台股以「微笑曲線」走向 32,000 點！富邦點名2026 年全球五大投資趨勢｜CMoney 股市爆料同學會 - CMoney",CMoney,https://www.cmoney.tw/forum/article/175234192,0.6
-2025-11-30,2882,2882 國泰金 - 🔥 國泰金法說消息發酵，金融股逆勢撐盤！ 🔥 12 月...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175237872,0.6
-2025-11-30,2882,元大投顧剛剛發布了一份國泰金(2882)的券商報告，目標價為65.00，多空評等為看多 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175238084,0.8
-2025-11-30,2882,【12/01券商評等報告彙整】國泰金(2882) 今日僅1家券商發布績效評等報告，評價為中立，目標價為63元。 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175230108,0.0
-2025-11-30,2882,2882 國泰金- 【國泰金(2882)盤後解析】資金回流帶動小幅上漲今日國...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175243674,0.5
-2025-11-30,2891,2891 中信金- 高雄資產專區快滿到掛牌排隊了，金控們搶位比抽黑卡還刺激^^｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175231556,0.2
-2025-11-30,3711,3711 日月光投控- 日月光瞄準矽光子技術新商機｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175225467,0.5
-2025-11-29,2308,2308 台達電- 台達電33億擴廠應對需求｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175216238,0.5
-2025-11-29,2317,2317 鴻海 - 外資震盪取量、散戶承接：鴻海短線不宜對賭｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175208975,-0.4
-2025-11-29,2317,2317 鴻海 - 主力持續賣超，借卷一路攀升，鴻海股價山雨欲來?｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175180535,-0.6
-2025-11-29,2317,2317 鴻海 - 主力持續賣超，借卷一路攀升，鴻海股價山雨欲來?｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175180535,-0.6
-2025-11-29,2317,2317 鴻海 - 鴻海2025W47+W48雙週籌碼變化｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175213405,0.0
-2025-11-29,2330,2330 台積電 - 籌碼面樂觀短線輪漲格局美股因感恩節休市，在外資休假交投...｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175209932,0.4
-2025-11-29,2330,2330 台積電 - 台積電股價仍未回升｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175216646,-0.5
-2025-11-29,2330,2330 台積電 - 買0050不如All in台積電，有兩個要思考的邏輯重點。｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175212551,0.6
-2025-11-29,2330,2330 台積電 - 買0050不如All in台積電，有兩個要思考的邏輯重點。｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175212551,0.6
-2025-11-29,2330,【即時新聞】台積電今日被點名為矽光子關鍵製造中心，2026年量產新技術 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-f3a701de-cd68-11f0-b641-4740da60940f,0.7
-2025-11-29,2382,2382 廣達- 廣達的AI 伺服器出貨量和營收在未來幾年將持續大幅成長｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175212936,0.8
-2025-11-29,2382,2382 廣達- 廣達的AI 伺服器出貨量和營收在未來幾年將持續大幅成長｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175212936,0.8
-2025-11-29,2454,"聯發科連五漲收1,395元 黃仁勳：Google TPU 點火「非輝達」AI 想像 - 經濟日報",經濟日報,https://money.udn.com/money/story/5710/9169123,0.8
-2025-11-29,2454,衝不停！聯發科股價周漲22％ 大摩等分析師紛紛上調目標價 - PChome Online 新聞,PChome Online 新聞,https://news.pchome.com.tw/finance/crwant/20251129/index-76438733477194316003.html,0.9
-2025-11-29,2454,衝不停！聯發科股價周漲22％ 大摩等分析師紛紛上調目標價 | CTWANT - LINE TODAY,LINE TODAY,https://today.line.me/tw/v3/article/MLnP3xQ,0.9
-2025-11-29,2454,2454 聯發科 - 聯發科獲大摩上調評級｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175216652,0.8
-2025-11-29,2454,聯發科、信驊 四檔搶鏡 - 經濟日報,經濟日報,https://money.udn.com/money/story/5739/9167732,0.5
-2025-11-29,2454,大摩急轉彎喊上1588元！聯發科火力全開 TPU爆量成長預估翻倍、外資全面回頭狂補研判 - Yahoo,Yahoo,https://tw.stock.yahoo.com/news/%E5%A4%A7%E6%91%A9%E6%80%A5%E8%BD%89%E5%BD%8E%E5%96%8A%E4%B8%8A1588%E5%85%83-%E8%81%AF%E7%99%BC%E7%A7%91%E7%81%AB%E5%8A%9B%E5%85%A8%E9%96%8B-tpu%E7%88%86%E9%87%8F%E6%88%90%E9%95%B7%E9%A0%90%E4%BC%B0%E7%BF%BB%E5%80%8D-%E5%A4%96%E8%B3%87%E5%85%A8%E9%9D%A2%E5%9B%9E%E9%A0%AD%E7%8B%82%E8%A3%9C%E7%A0%94%E5%88%A4-082500564.html,0.9
-2025-11-29,2454,2025.11.26【盤後解析選股】波若威(3163)、聯發科(2454)、金像電(2368)、上詮(3363)-股市駱哥 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/3601-8169fb2b-cd3f-11f0-bfdb-b030870fa512,0.0
-2025-11-29,2454,聯發科股價谷底回升- 日報 - 工商時報,工商時報,https://www.ctee.com.tw/news/20251130700152-439903,0.6
-2025-11-29,2881,三大法人買賣超 – 外資買超(2330)台積電、(3037)欣興，投信買超(2881)富邦金、(3293)鈊象，法人合計買超76.89億元 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/hotstock/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--3037-%E6%AC%A3%E8%88%88-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2881-%E5%AF%8C%E9%82%A6%E9%87%91--3293-%E9%88%8A%E8%B1%A1-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%8576-89%E5%84%84%E5%85%83--1125--6925681c289e7442477d4aaa,0.5
-2025-11-29,2881,《金融股》富邦金居金控獲利王｜新聞快訊｜豐雲學堂 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/news/692c07918ff59b56a6b23bba,0.7
-2025-11-29,2881,內資鎖碼股 一路賺到明年 富邦金、聯發科等交投主旋律 - 經濟日報,經濟日報,https://money.udn.com/money/story/5607/9171734,0.6
-2025-11-29,2881,內資鎖碼股 一路賺到明年 富邦金、聯發科等交投主旋律 - 聯合新聞網,聯合新聞網,https://udn.com/news/story/7251/9171734,0.6
-2025-11-29,2881,富邦金居金控獲利王- 日報 - 工商時報,工商時報,https://www.ctee.com.tw/news/20251130700156-439903,0.8
-2025-11-29,2881,【即時新聞】富邦金最新受惠降息循環與台股多頭展望，法人點名為2026年內資鎖碼標的 - cmnews.com.tw,cmnews.com.tw,https://cmnews.com.tw/article/newsyoudeservetoknow-0b6de4d4-cd69-11f0-8a87-f63880b5ce7e,0.6
-2025-11-29,2882,2882 國泰金- [新聞] 李長庚喊台股3萬點不是夢｜CMoney 股市爆料同學會 - CMoney,CMoney,https://www.cmoney.tw/forum/article/175210853,0.6
-2025-11-29,2882,2882 國泰金- [新聞] 李長庚喊台股3萬點不是夢｜CMoney 股市爆料同學會 - 理財寶,理財寶,https://www.cmoney.tw/forum/article/175210853,0.6
-2025-11-29,2891,《台北股市》投信28日賣超股：旺宏、中信金、南電 - 富聯網,富聯網,https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6012643001&PU=1002,-0.5
-2025-11-29,2891,1表看》壽險金控留意！明年因「1件事」恐吃獲利中信金、玉山金、元大金、兆豐金現金殖利率逾4％ 法人首選是這2檔 - 上市櫃 - 旺得富理財網,旺得富理財網,https://wantrich.chinatimes.com/news/20251129900009-420101,0.4
-2025-11-29,2891,獲利創高不愛？中信金遭大哥倒貨4.8萬張最慘 這檔被連砍16日提款103億 - Yahoo,Yahoo,https://tw.stock.yahoo.com/news/%E7%8D%B2%E5%88%A9%E5%89%B5%E9%AB%98%E4%B8%8D%E6%84%9B-%E4%B8%AD%E4%BF%A1%E9%87%91%E9%81%AD%E5%A4%A7%E5%93%A5%E5%80%92%E8%B2%A84-8%E8%90%AC%E5%BC%B5%E6%9C%80%E6%85%98-%E9%80%99%E6%AA%94%E8%A2%AB%E9%80%A3%E7%A0%8D16%E6%97%A5%E6%8F%90%E6%AC%BE103%E5%84%84-113000545.html,-0.9
-2025-11-29,3711,三大法人買賣超– 外資買超(2327)國巨*、(3711)日月光投控，投信買超(2330)台積電、(8358)金居，法人合計賣超649.46億元(1105)｜豐雲學堂2025 年 11 月 - sinotrade.com.tw,sinotrade.com.tw,https://www.sinotrade.com.tw/richclub/hotstock/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B3%A3%E8%B6%85-%E2%80%93-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85-2327-%E5%9C%8B%E5%B7%A8---3711-%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%85-2330-%E5%8F%B0%E7%A9%8D%E9%9B%BB--8358-%E9%87%91%E5%B1%85-%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85649-46%E5%84%84%E5%85%83--1105--690b0db1c34df711570aecba,1.0
-2025-11-29,3711,2026年AI超級循環來襲！GW級資料中心引爆CoWoS外溢效應： 日月光投控、京元電子、力成 - news.cnyes.com,news.cnyes.com,https://news.cnyes.com/news/id/6255778,0.8
