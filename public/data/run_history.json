@@ -516,5 +516,16 @@
   "samples": 1996,
   "runner": "GitHub Actions",
   "runUrl": "https://github.com/scratchinai01/MMR-Mixed-Methods-Research-in-the-Age-of-Analytics/actions/runs/48944703139"
+ },
+ {
+  "startedAt": "2026-12-15T19:21:32+08:00",
+  "totalSeconds": 28.7,
+  "finmindNew": 81,
+  "finmindFromCache": 3610,
+  "geminiCalls": 3,
+  "articles": 15625,
+  "samples": 2005,
+  "runner": "GitHub Actions",
+  "runUrl": "https://github.com/scratchinai01/MMR-Mixed-Methods-Research-in-the-Age-of-Analytics/actions/runs/49528230803"
  }
 ]
